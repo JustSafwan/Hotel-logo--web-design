@@ -1,4 +1,4 @@
-**View this website : https://dev-safwan.github.io/assignment-2/**
+
 
 # Hotel Booking Website
 
